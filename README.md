@@ -16,6 +16,3 @@ Welcome to my GitHub profile. Here I share my own projects, usually in the field
 
 ## 💻 Stack of technologies that I use:
 [![Stack](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,git,github,apple,linux)](https://skillicons.dev)
-
-## 👀 Wanna contact me?
-- **Telegram** [Send DM](https://telegram.me/F1ameX)
