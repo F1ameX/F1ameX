@@ -2,7 +2,7 @@
 
 # Hi, I'm Andrew 👋
 
-I'm a **Data Scientist** and Computer Science student at **Novosibirsk State University**, currently based in **Bishkek, Kyrgyzstan**.
+I'm a **Data Analyst** and Computer Science student at **Novosibirsk State University**, currently based in **Bishkek, Kyrgyzstan**.
 
 I work primarily with **Data Science, Machine Learning, and applied analytics**, focusing on building practical solutions around real-world data.
 
@@ -12,7 +12,6 @@ This GitHub contains my personal projects, experiments, university work, and imp
 
 - 📍 **Bishkek, Kyrgyzstan**
 - 🎓 **B.Sc. in Computer Science and Engineering**, Novosibirsk State University
-- 💼 **Data Scientist**
 - 📊 Interested in **Machine Learning, Data Science, Analytics, and applied AI**
 - 🛠 Mainly working with **Python and the modern data/ML ecosystem**
 
